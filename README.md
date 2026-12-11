@@ -15,6 +15,10 @@ Portal de atención al cliente para despachos de abogados. Prototipo en modo dem
 
 Es un solo archivo, `index.html`, sin dependencias que instalar. Ábrelo en el navegador o publícalo con GitHub Pages.
 
+## Versión con base de datos
+
+La carpeta [`web/`](web/) contiene la versión de producción con Next.js y PostgreSQL: cuentas de cliente y abogado, datos guardados y documentos reales. Las instrucciones están en [`web/README.md`](web/README.md).
+
 ## Importante
 
 Esta versión es una demostración: los datos son de ejemplo, viven solo en el navegador de quien la usa y se pierden al cerrar la página. Los pagos son simulados. No uses este prototipo con información real de clientes.
